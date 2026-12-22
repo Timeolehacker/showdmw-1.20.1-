@@ -1,0 +1,8 @@
+{
+  "block.showdmx.par": "PAR LED",
+  "block.showdmx.derby": "Derby",
+  "block.showdmx.lyre": "Lyre",
+  "block.showdmx.laser": "Laser",
+  "block.showdmx.console": "Console DMX",
+  "itemGroup.showdmx": "Show DMX"
+}

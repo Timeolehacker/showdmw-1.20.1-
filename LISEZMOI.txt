@@ -1,0 +1,20 @@
+SHOW DMX - Forge 1.20.1
+
+COMPILER
+1. Installe le JDK 17 (Temurin 17).
+2. Telecharge le MDK de Forge 1.20.1 (files.minecraftforge.net, bouton "Mdk") et decompresse-le.
+3. Dans le MDK, supprime le dossier "src" et copie le dossier "src" de ce zip a la place.
+4. Dans gradle.properties du MDK : mod_id=showdmx et mod_group_id=fr.showdmx
+5. Dans un terminal ouvert dans le dossier du MDK :
+   Windows : gradlew.bat build
+   Mac/Linux : ./gradlew build
+   (long la premiere fois, il faut internet)
+6. Prends le .jar dans build/libs et mets-le dans le dossier "mods" de ton Minecraft Forge.
+
+UTILISER
+- Onglet creatif "Show DMX".
+- Clic sur un plafond : le projecteur eclaire vers le bas. Sur le sol : vers le haut. Sur un mur : vers l'avant.
+- Pose la console, clic droit, choisis le groupe (TOUT, PAR, DERBY, LYRES, LASERS), puis ON.
+- Portee : 32 blocs en largeur, 16 en hauteur.
+- Mouvement : agit sur les lyres et les lasers.
+- Joue de nuit ou dans une salle fermee.

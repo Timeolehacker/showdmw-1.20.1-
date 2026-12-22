@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "showdmx:block/lyre"
+    },
+    "facing=down": {
+      "model": "showdmx:block/lyre",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "showdmx:block/lyre",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "showdmx:block/lyre",
+      "x": 90,
+      "y": 180
+    },
+    "facing=east": {
+      "model": "showdmx:block/lyre",
+      "x": 90,
+      "y": 90
+    },
+    "facing=west": {
+      "model": "showdmx:block/lyre",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

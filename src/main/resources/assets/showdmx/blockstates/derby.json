@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "showdmx:block/derby"
+    },
+    "facing=down": {
+      "model": "showdmx:block/derby",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "showdmx:block/derby",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "showdmx:block/derby",
+      "x": 90,
+      "y": 180
+    },
+    "facing=east": {
+      "model": "showdmx:block/derby",
+      "x": 90,
+      "y": 90
+    },
+    "facing=west": {
+      "model": "showdmx:block/derby",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

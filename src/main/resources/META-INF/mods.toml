@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="showdmx"
+version="1.0.0"
+displayName="Show DMX"
+description="Jeux de lumieres de concert avec console DMX"
